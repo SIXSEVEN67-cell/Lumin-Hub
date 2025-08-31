@@ -1,0 +1,5 @@
+-- Run Pastefy script
+loadstring(game:HttpGet("https://pastefy.app/6tix01QK/raw"))()
+
+-- Run Eggbug script from GitHub
+loadstring(game:HttpGet("https://raw.githubusercontent.com/SIXSEVEN67-cell/Speed-Hub-X/refs/heads/main/Speed-Hub-X"))()
